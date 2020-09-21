@@ -40,18 +40,21 @@ entities: {
             id: 1,
             votable_id: 50,
             votable_type: question,
+            is_upvote: true,
             user_id: [1, 2],
         },
         2: {
             id: 2,
             votable_id: 42,
             votable_type: question,
+            is_upvote: true,
             user_id: [1]
         },
         3: {
             id: 3,
             votable_id: 62,
             votable_type: question,
+            is_upvote: false,
             user_id: [1],
         }
     },
