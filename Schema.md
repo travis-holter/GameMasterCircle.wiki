@@ -1,11 +1,13 @@
 # Users
-| Column          | Data Type | Options               |   |   |
-|-----------------|-----------|-----------------------|---|---|
-| id              | integer   | not null, primary key |   |   |
-| username        | string    | not null, unique      |   |   |
-| email           | string    | not null, unique      |   |   |
-| password_digest | string    | not null, unique      |   |   |
-| session_token   | string    | not null, unique      |   |   |
+| Column          | Data Type | Options               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| username        | string    | not null, unique      |
+| email           | string    | not null, unique      |
+| password_digest | string    | not null, unique      |
+| session_token   | string    | not null, unique      |
+| created_at      | datetime  | not null              |
+| session_token   | datetime  | not null              |
 
 # Questions
 | Column      | Data Type | Options               |   |   |
