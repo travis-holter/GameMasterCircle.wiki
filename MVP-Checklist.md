@@ -25,3 +25,5 @@ MVP Checklist:
 
 7. Upvote/downvote Answers
 * User can upvote or downvote questions and answers
+* Only logged in users can upvote/downvote
+* Attempting to vote while not signed in prompts a sign in modal
