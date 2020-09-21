@@ -19,6 +19,9 @@
 > * questions index
 > > * questions items
 
+* /questions/:questionId
+> * question item
+
 * /questions/ask
 > * question form
 
