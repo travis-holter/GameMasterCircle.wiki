@@ -34,8 +34,6 @@
 | Column       | Data Type | Options               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
-| question_id  | integer   | not null              |
-| answer_id    | integer   | not null              |
 | user_id      | integer   | not null              |
 | is_upvote    | boolean   | not null              |
 | votable_id   | integer   | can be null           |
